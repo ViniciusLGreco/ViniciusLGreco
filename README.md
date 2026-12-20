@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="">
+<img src="assets/banner.png" alt="Abrir o arquivo do banner do perfil">
 
 # Vinicius Greco
 
