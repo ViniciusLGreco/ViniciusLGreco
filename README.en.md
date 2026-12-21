@@ -14,6 +14,10 @@ My interests include user experience, digital accessibility, artificial intellig
 
 A web guide to digital accessibility for older adults. It explores interactive examples of contrast, text sizing, and text-to-speech.
 
+### [Room booking](https://github.com/ViniciusLGreco/reserva-salas-frameworks)
+
+A prototype for browsing rooms, viewing details, and creating or cancelling bookings. Sign-in is simulated, and bookings are stored in the browser.
+
 ## Technologies used in projects
 
 - **UADG-WS** · HTML, CSS, and JavaScript.

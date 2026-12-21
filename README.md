@@ -14,10 +14,14 @@ Tenho interesse em experiência do usuário, acessibilidade digital, inteligênc
 
 Guia web sobre acessibilidade digital para pessoas idosas. Explora exemplos interativos de contraste, tamanho de texto e leitura em voz alta.
 
+### [Reserva de salas](https://github.com/ViniciusLGreco/reserva-salas-frameworks)
+
+Protótipo para consultar salas, ver seus detalhes e criar ou cancelar reservas. O login é simulado e as reservas são armazenadas no navegador.
+
 ## Tecnologias nos projetos
 
 - **UADG-WS** · HTML, CSS e JavaScript.
-- **Reserva de salas** · Vue 3, Vuetify e Vite, em um protótipo de frontend.
+- **Reserva de salas** · Vue 3, Vue Router, Vuetify e Vite.
 
 ## Links
 
