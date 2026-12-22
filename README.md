@@ -18,10 +18,18 @@ Guia web sobre acessibilidade digital para pessoas idosas. Explora exemplos inte
 
 Protótipo para consultar salas, ver seus detalhes e criar ou cancelar reservas. O login é simulado e as reservas são armazenadas no navegador.
 
+### [Flowcraft — Visual Journey Studio](https://github.com/ViniciusLGreco/flowcraft)
+
+Estúdio visual para desenhar, validar e simular jornadas digitais. Inclui diagnóstico estrutural, rascunho local e troca de arquivos JSON.
+
+[Demonstração online](https://viniciuslgreco.github.io/flowcraft/)
+
 ## Tecnologias nos projetos
 
 - **UADG-WS** · HTML, CSS e JavaScript.
 - **Reserva de salas** · Vue 3, Vue Router, Vuetify e Vite.
+
+- **Flowcraft** · Vue 3, TypeScript, Vite e Vue Flow.
 
 ## Links
 

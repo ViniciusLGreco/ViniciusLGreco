@@ -18,10 +18,18 @@ A web guide to digital accessibility for older adults. It explores interactive e
 
 A prototype for browsing rooms, viewing details, and creating or cancelling bookings. Sign-in is simulated, and bookings are stored in the browser.
 
+### [Flowcraft — Visual Journey Studio](https://github.com/ViniciusLGreco/flowcraft)
+
+A visual studio for mapping, validating, and simulating digital journeys. It includes structural diagnostics, local drafts, and JSON import and export.
+
+[Live demo](https://viniciuslgreco.github.io/flowcraft/)
+
 ## Technologies used in projects
 
 - **UADG-WS** · HTML, CSS, and JavaScript.
 - **Room booking** · Vue 3, Vuetify, and Vite in an frontend prototype.
+
+- **Flowcraft** · Vue 3, TypeScript, Vite, and Vue Flow.
 
 ## Links
 
