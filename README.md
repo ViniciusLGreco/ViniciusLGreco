@@ -24,6 +24,12 @@ Estúdio visual para desenhar, validar e simular jornadas digitais. Inclui diagn
 
 [Demonstração online](https://viniciuslgreco.github.io/flowcraft/)
 
+### [MATERIA — The Art of Surface](https://github.com/ViniciusLGreco/materia)
+
+Exposição digital interativa sobre luz e superfície. Explore Glass, Alloy, Obsidian e Flux em uma escultura procedural.
+
+[Demonstração online](https://viniciuslgreco.github.io/materia/)
+
 ## Tecnologias nos projetos
 
 - **UADG-WS** · HTML, CSS e JavaScript.
