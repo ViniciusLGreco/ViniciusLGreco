@@ -24,6 +24,12 @@ A visual studio for mapping, validating, and simulating digital journeys. It inc
 
 [Live demo](https://viniciuslgreco.github.io/flowcraft/)
 
+### [MATERIA — The Art of Surface](https://github.com/ViniciusLGreco/materia)
+
+An interactive digital exhibition about light and surface. Explore Glass, Alloy, Obsidian, and Flux through a procedural sculpture.
+
+[Live demo](https://viniciuslgreco.github.io/materia/)
+
 ## Technologies used in projects
 
 - **UADG-WS** · HTML, CSS, and JavaScript.
