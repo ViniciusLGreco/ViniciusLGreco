@@ -30,6 +30,12 @@ An interactive digital exhibition about light and surface. Explore Glass, Alloy,
 
 [Live demo](https://viniciuslgreco.github.io/materia/)
 
+### [A11y Lab — Accessibility Experience Studio](https://github.com/ViniciusLGreco/a11y-lab)
+
+An experimental educational lab for exploring digital barriers, applying corrections, and interpreting evidence. It brings together digital accessibility, UX design, design systems, and interface evaluation.
+
+[Live demo](https://viniciuslgreco.github.io/a11y-lab/)
+
 ## Technologies used in projects
 
 - **UADG-WS** · HTML, CSS, and JavaScript.

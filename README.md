@@ -30,6 +30,12 @@ Exposição digital interativa sobre luz e superfície. Explore Glass, Alloy, Ob
 
 [Demonstração online](https://viniciuslgreco.github.io/materia/)
 
+### [A11y Lab — Accessibility Experience Studio](https://github.com/ViniciusLGreco/a11y-lab)
+
+Laboratório educacional experimental para explorar barreiras digitais, aplicar correções e interpretar evidências. Reúne acessibilidade digital, UX Design, Design Systems e avaliação de interfaces.
+
+[Demonstração online](https://viniciuslgreco.github.io/a11y-lab/)
+
 ## Tecnologias nos projetos
 
 - **UADG-WS** · HTML, CSS e JavaScript.
