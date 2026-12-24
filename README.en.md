@@ -36,6 +36,12 @@ An experimental educational lab for exploring digital barriers, applying correct
 
 [Live demo](https://viniciuslgreco.github.io/a11y-lab/)
 
+### [Data Atlas — Visual Analytics Studio](https://github.com/ViniciusLGreco/data-atlas)
+
+A local-first studio for exploring CSV data, comparing groups, and recording reproducible evidence. It brings together visual analytics, query traceability, and editorial presentation of findings.
+
+[Live demo](https://viniciuslgreco.github.io/data-atlas/)
+
 ## Technologies used in projects
 
 - **UADG-WS** · HTML, CSS, and JavaScript.
